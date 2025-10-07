@@ -1,0 +1,8 @@
+D:\OOP7\bin\Debug\OOP7.exe.config
+D:\OOP7\bin\Debug\OOP7.exe
+D:\OOP7\bin\Debug\OOP7.pdb
+D:\OOP7\obj\Debug\OOP7.csproj.AssemblyReference.cache
+D:\OOP7\obj\Debug\OOP7.csproj.CoreCompileInputs.cache
+D:\OOP7\obj\Debug\OOP7.exe
+D:\OOP7\obj\Debug\OOP7.pdb
+D:\OOP7\obj\Debug\OOP7.exe.config
